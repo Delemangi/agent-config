@@ -1,7 +1,7 @@
 {
   "zoom": 1.0,
   "sounds": {
-    "enabled": false
+    "enabled": true
   },
   "font_ligatures": false,
   "terminal_line_height": 1.0,
