@@ -212,6 +212,16 @@
       "skillFolderHash": "a239f1f476a9fc06affba5aa37a28a2f2717e563",
       "installedAt": "2026-11-21T20:33:49.476Z",
       "updatedAt": "2026-11-21T20:34:23.048Z"
+    },
+    "council-review": {
+      "source": "osint-forge/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/osint-forge/skills.git",
+      "commit": "1534aab556860b667a6df1314e4a4d8c1a6e73e4",
+      "skillPath": "skills/council-review/SKILL.md",
+      "skillFolderHash": "7b3969e3a6b4eb9791948ca06e5bbef6aab762c5",
+      "installedAt": "2026-11-27T00:50:05.940Z",
+      "updatedAt": "2026-11-27T00:50:05.940Z"
     }
   },
   "dismissed": {

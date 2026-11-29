@@ -43,13 +43,21 @@
         },
         "type": "local"
       },
+      "finki_hub_data": {
+        "disabled": true,
+        "headers": {
+          "Authorization": "Bearer {file:~/.config/opencode/secrets/directus-mcp-token}"
+        },
+        "type": "remote",
+        "url": "https://data.finki-hub.com/mcp"
+      },
       "grep_app": {
         "disabled": false,
         "type": "remote",
         "url": "https://mcp.grep.app"
       },
       "notion": {
-        "disabled": false,
+        "disabled": true,
         "type": "remote",
         "url": "https://mcp.notion.com/mcp"
       },
@@ -62,6 +70,34 @@
           "PLANE_BASE_URL": "",
           "PLANE_WORKSPACE_SLUG": ""
         },
+        "type": "local"
+      },
+      "posthog": {
+        "disabled": true,
+        "type": "remote",
+        "url": "https://mcp.posthog.com/mcp?readonly=true&mode=cli&features=error_tracking,product_analytics,flags&resources=none"
+      },
+      "rea": {
+        "command": ["rea", "mcp"],
+        "disabled": true,
+        "environment": {
+          "GHIDRA_INSTALL_DIR": "C:\\Users\\Stefan\\tools\\ghidra_12.2_PUBLIC",
+          "JAVA_HOME": "C:\\Program Files\\Amazon Corretto\\jdk25.0.5_1"
+        },
+        "type": "local"
+      },
+      "rea-lab": {
+        "command": [
+          "ssh",
+          "-o",
+          "BatchMode=yes",
+          "-o",
+          "ConnectTimeout=10",
+          "lab",
+          "/usr/local/bin/rea-lab",
+          "mcp"
+        ],
+        "disabled": true,
         "type": "local"
       }
     }

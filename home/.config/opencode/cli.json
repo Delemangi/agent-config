@@ -17,7 +17,7 @@
     "permissions": "autoaccept",
     "scrollbar": true,
     "sidebar": "auto",
-    "thinking": "hide",
+    "thinking": "show",
     "tps": true,
     "verbosity": "high"
   },
@@ -27,6 +27,6 @@
   },
   "theme": {
     "mode": "system",
-    "name": "github"
+    "name": "aura"
   }
 }
