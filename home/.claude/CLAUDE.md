@@ -5,6 +5,8 @@
 - Preserve configured human Git identities. Never add or retain AI/tool/vendor attribution, co-author trailers, "generated with" lines, model or harness names, session URLs/IDs, request IDs, or promotional text in commits, tags, PRs, issues, comments, code, docs, or artifacts unless the user explicitly requests that exact text. Before committing, inspect the staged diff and message and strip such clues. Tool names are allowed only when they are the subject of the change or required by configuration or documentation.
 - Never force-push a branch unless absolutely necessary or the user explicitly requests it.
 - Before opening a new PR, issue, or similar contribution, search for existing examples and follow the repository's conventions for titles, templates, labels, and description structure.
+- If the target repository has a PR template, follow it and fill its sections briefly.
+- Keep PR descriptions short, concise, and to the point: state the high-level changes and their purpose. Never include test runs, test counts ("100 tests run"), command output, or other verification evidence; report those in the conversation instead.
 - Before posting, submitting, editing, or deleting any PR comment or review, show the exact proposed content (or identify what would be deleted) and obtain explicit approval. A request to inspect or review a PR does not authorize publishing findings.
 - Before claiming a task is complete, run the relevant tests/checks and report the exact commands and results; if something could not be verified, say so.
 - Make the smallest change that satisfies the request; avoid unrelated refactors, reformatting, dependency churn, or drive-by fixes.
