@@ -8,4 +8,5 @@ Public configuration files for OpenCode, Claude Code, Codex, and Antigravity.
 - `home/.claude/` — Claude
 - `home/.codex/` — Codex
 - `home/.gemini/` — Antigravity
+- `home/.config/herdr-app/` — Herdr app
 - `home/.agents/.skill-lock.json` — skills lockfile
