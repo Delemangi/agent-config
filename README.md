@@ -13,6 +13,10 @@ My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude 
 - **Herdr** - `home/.config/herdr-app/`: settings, keybindings, and the main-panels layout. The [Sandglass](https://github.com/Delemangi/sandglass) usage mod is installed separately, not vendored.
 - **Skills** — `home/.agents/.skill-lock.json` records which skills are installed and where they came from. The skill files themselves are ignored by Git, so this lockfile is what makes the set reproducible.
 
+## Validation
+
+`npm run validate` checks everything in here: it parses each JSON, JSONC, TOML and YAML file, syntax-checks the `.mjs` scripts, enforces the `.editorconfig` text rules, resolves relative Markdown links, and scans for credential-shaped strings. CI runs the same command on pushes and pull requests, plus `actionlint` on the workflows and `gitleaks` over the history.
+
 ## License
 
 This project is licensed under the terms of the MIT license.
