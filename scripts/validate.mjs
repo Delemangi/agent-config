@@ -89,7 +89,8 @@ function checkToml(file, text) {
   try {
     parseToml(text)
   } catch (error) {
-    fail(file, `invalid TOML: ${firstLine(error.message)}`)
+    const where = error.line ? ` at ${error.line}:${error.column}` : ''
+    fail(file, `invalid TOML${where}: ${firstLine(error.message)}`)
   }
 }
 
@@ -111,6 +112,13 @@ function checkYaml(file, text) {
   }
 }
 
+// Git treats a NUL byte near the start of a file as a binary marker. The text
+// rules do not apply to those files, and scanning them for prose or tokens just
+// produces noise.
+function isBinary(buffer) {
+  return buffer.subarray(0, 8000).includes(0)
+}
+
 function checkText(file, text, name, buffer) {
   if (GENERATED.has(file)) return
   if (buffer.subarray(0, 3).equals(Buffer.from([0xef, 0xbb, 0xbf]))) {
@@ -127,14 +135,24 @@ function checkText(file, text, name, buffer) {
   }
 }
 
+function decode(value) {
+  try {
+    return decodeURI(value)
+  } catch {
+    return value
+  }
+}
+
 async function checkLinks(file, text) {
   const pattern = /\[[^\]]*\]\(\s*(<[^>]+>|[^)\s]+)(?:\s+["'][^"']*["'])?\s*\)/g
+  const directory = path.dirname(path.join(root, file))
   for (const match of text.matchAll(pattern)) {
     const target = match[1].replace(/^<|>$/g, '')
     if (/^(?:[a-z][a-z0-9+.-]*:|#)/i.test(target)) continue
-    const clean = decodeURI(target.split('#')[0])
+    const clean = decode(target.split('#')[0])
     if (!clean) continue
-    const resolved = path.resolve(path.dirname(path.join(root, file)), clean)
+    // GitHub resolves a leading slash against the repository root, not the filesystem root.
+    const resolved = clean.startsWith('/') ? path.join(root, clean) : path.resolve(directory, clean)
     try {
       await stat(resolved)
     } catch {
@@ -182,7 +200,7 @@ for (const absolute of files) {
     counters.yaml += 1
   }
 
-  if (!/\.(?:png|jpe?g|gif|webp|ico|woff2?|ttf)$/i.test(name)) {
+  if (!isBinary(buffer)) {
     checkText(file, text, name, buffer)
     checkSecrets(file, text)
   }
