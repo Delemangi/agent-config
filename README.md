@@ -15,7 +15,7 @@ My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude 
 
 ## Validation
 
-`npm run validate` checks everything in here: it parses each JSON, JSONC, TOML and YAML file, syntax-checks the `.mjs` scripts, enforces LF endings, a final newline, no trailing whitespace and no byte order mark, resolves relative Markdown links, and scans for credential-shaped strings. Binary files are skipped. CI runs the same command on pushes to `main` and on pull requests, plus `actionlint` on the workflows and `gitleaks` over the history.
+`npm run validate` checks everything in here: it parses each JSON, JSONC, TOML and YAML file, syntax-checks the `.mjs` scripts, enforces LF endings, a final newline, no trailing whitespace and no byte order mark, resolves relative Markdown links, and scans for credential-shaped strings. Binary files are skipped. CI runs the same command on pushes to `main` and on pull requests, plus `actionlint` on the workflows.
 
 ## License
 
