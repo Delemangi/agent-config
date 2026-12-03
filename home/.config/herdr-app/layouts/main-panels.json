@@ -1,9 +1,5 @@
 {
   "id": "root",
-  "cloned_from": {
-    "name": "main",
-    "version": "0.1.18"
-  },
   "type": "row",
   "children": [
     {
@@ -159,7 +155,7 @@
                 "mod": "sandglass"
               },
               "size": {
-                "px": 300
+                "px": 305
               },
               "min": 250,
               "max": 420,
@@ -175,14 +171,38 @@
           "gap": 8
         },
         {
-          "id": "status",
-          "type": "block",
-          "content": {
-            "mod": "workspace-status"
-          },
+          "id": "sandglass-button-row",
+          "type": "row",
+          "children": [
+            {
+              "id": "status",
+              "type": "block",
+              "content": {
+                "mod": "workspace-status"
+              },
+              "size": {
+                "weight": 1
+              }
+            },
+            {
+              "id": "sandglass-button",
+              "type": "block",
+              "content": {
+                "mod": "sandglass",
+                "props": {
+                  "button": true,
+                  "show": "weekly"
+                }
+              },
+              "size": {
+                "px": 64
+              }
+            }
+          ],
           "size": {
             "px": 28
-          }
+          },
+          "resizable": false
         }
       ],
       "resizable": false
