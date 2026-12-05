@@ -17,6 +17,21 @@
 - Stop servers, watchers, tunnels, and other background processes you started when the task ends; report anything you intentionally left running and why.
 - Never expose credentials, tokens, private keys, connection strings, or authentication material in output, logs, patches, commits, or tool arguments. Do not read files named exactly `.env`.
 
+## Local Tooling
+
+These CLIs are installed and on `PATH`. Prefer them over hand-rolled alternatives, and run `<tool> --help` for flags.
+
+- `rg`, `fd` — search file contents and paths faster than grep/find.
+- `ast-grep` (`sg`) — structural code search and rewrite.
+- `jq`, `yq`, `taplo` — query or edit JSON and YAML/XML, and validate or format TOML.
+- `sqlite3` — query SQLite databases such as app state, caches and local storage.
+- `difft` — syntax-aware diffs (`difft a b` or `GIT_EXTERNAL_DIFF=difft git diff`).
+- `pdftotext`, `pdftoppm` — extract PDF text or render PDF pages.
+- `shellcheck` — lint shell scripts.
+- `ruff`, `uv` — lint and format Python, and run isolated Python tools.
+- `pandoc` — convert between document formats.
+- `xxd`, `7z` — inspect binaries and handle archives.
+
 ## Post-Merge Cleanup
 
 - After a branch's work is merged, finish the task: in the primary checkout switch to the default branch (`main` unless the repository names another), update it with `git pull --ff-only`, and delete the merged branch with `git branch -d`.

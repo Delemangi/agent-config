@@ -16,6 +16,21 @@
 - Stop servers, watchers, tunnels, and other background processes you started when the task ends; report anything you intentionally left running and why.
 - Do not read files named exactly `.env`. Other filenames are not categorically blocked, but never expose credentials, tokens, private keys, connection strings, or authentication material in output, logs, patches, commits, or tool arguments.
 
+## Local Tooling
+
+These CLIs are installed and on `PATH`. Prefer them over hand-rolled alternatives, and run `<tool> --help` for flags.
+
+- `rg`, `fd` — search file contents and paths faster than grep/find.
+- `ast-grep` (`sg`) — structural code search and rewrite.
+- `jq`, `yq`, `taplo` — query or edit JSON and YAML/XML, and validate or format TOML.
+- `sqlite3` — query SQLite databases such as app state, caches and local storage.
+- `difft` — syntax-aware diffs (`difft a b` or `GIT_EXTERNAL_DIFF=difft git diff`).
+- `pdftotext`, `pdftoppm` — extract PDF text or render PDF pages.
+- `shellcheck` — lint shell scripts.
+- `ruff`, `uv` — lint and format Python, and run isolated Python tools.
+- `pandoc` — convert between document formats.
+- `xxd`, `7z` — inspect binaries and handle archives.
+
 ## Windows Launching
 
 - Prefer PowerShell 7 for Windows automation; use syntax appropriate to the actual shell.
