@@ -6,14 +6,6 @@
     "context7",
     "gh_grep"
   ],
-  "multiplexer": {
-    "type": "herdr",
-    "agents": [
-      "*",
-      "!explorer",
-      "!observer"
-    ]
-  },
   "preset": "opencode-go",
   "presets": {
     "openai": {
