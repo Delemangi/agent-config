@@ -6,6 +6,14 @@
     "context7",
     "gh_grep"
   ],
+  "multiplexer": {
+    "type": "herdr",
+    "agents": [
+      "*",
+      "!explorer",
+      "!observer"
+    ]
+  },
   "preset": "opencode-go",
   "presets": {
     "openai": {
@@ -19,6 +27,7 @@
           "skills": [
             "frontend-design",
             "ui-ux-pro-max",
+            "design-system",
             "web-design-guidelines",
             "find-docs",
             "shadcn",
@@ -102,6 +111,7 @@
           "skills": [
             "frontend-design",
             "ui-ux-pro-max",
+            "design-system",
             "web-design-guidelines",
             "find-docs",
             "shadcn",
