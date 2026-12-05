@@ -18,18 +18,14 @@
 
 ## Local Tooling
 
-These CLIs are installed and on `PATH`. Prefer them over hand-rolled alternatives, and run `<tool> --help` for flags.
+A non-exhaustive list of installed CLIs worth reaching for; other tools may also be available. Run `<tool> --help` for flags.
 
-- `rg`, `fd` — search file contents and paths faster than grep/find.
-- `ast-grep` (`sg`) — structural code search and rewrite.
-- `jq`, `yq`, `taplo` — query or edit JSON and YAML/XML, and validate or format TOML.
-- `sqlite3` — query SQLite databases such as app state, caches and local storage.
-- `difft` — syntax-aware diffs (`difft a b` or `GIT_EXTERNAL_DIFF=difft git diff`).
-- `pdftotext`, `pdftoppm` — extract PDF text or render PDF pages.
-- `shellcheck` — lint shell scripts.
-- `ruff`, `uv` — lint and format Python, and run isolated Python tools.
-- `pandoc` — convert between document formats.
-- `xxd`, `7z` — inspect binaries and handle archives.
+- Search: `rg`, `fd` for contents and paths; `ast-grep` (`sg`) for structural search and rewrite.
+- Data: `jq`, `yq`, `taplo` for JSON, YAML/XML and TOML; `sqlite3` for SQLite databases.
+- Code: `shellcheck`, `ruff`, `uv` for shell/Python checks and isolated tools; `difft` for syntax-aware diffs.
+- Documents and binaries: `pdftotext`, `pdftoppm`, `pandoc`, `xxd`, `7z`.
+- Platform: `gh`, `glab`, `docker`, `bun`, `pnpm`, `npx`.
+- Harnesses: `hc` for Herdr terminals; `sonar`, `ctx7`, `rea` for SonarQube, Context7 docs and reverse engineering.
 
 ## Post-Merge Cleanup
 
