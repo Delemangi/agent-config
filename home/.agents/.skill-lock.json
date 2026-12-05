@@ -28,14 +28,14 @@
       "updatedAt": "2026-07-09T22:32:51.098Z"
     },
     "ai-sdk": {
-      "commit": "64f28b9876e77adbe002aec9423498afdc0c3bc1",
+      "commit": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
       "installedAt": "2026-06-26T21:25:52.338Z",
-      "skillFolderHash": "f0a63823ca82c30c6af320e94cbed1d769503196",
+      "skillFolderHash": "8ae2ea95c5d983d0843bf973a9db352398b7802a",
       "skillPath": "skills/ai-sdk/SKILL.md",
       "source": "vercel/ai",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel/ai.git",
-      "updatedAt": "2026-12-03T22:30:43.931Z"
+      "updatedAt": "2026-12-05T00:14:19.902Z"
     },
     "brand": {
       "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
@@ -156,14 +156,14 @@
       "updatedAt": "2026-11-19T01:00:08.594Z"
     },
     "reverse-engineer-anything": {
-      "commit": "6195b3d66bc45e1656813508b640dc52ff397eb0",
+      "commit": "20099225331f41100899737f4d3d0c86cc6621ec",
       "installedAt": "2026-10-10T20:06:59.420Z",
-      "skillFolderHash": "865fff547200e43d0d51c08f7c3c5bfc6334adbb",
+      "skillFolderHash": "e654ddf0479bc390d8f6830c541219eca3e6d835",
       "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
       "source": "morluto/rea",
       "sourceType": "github",
       "sourceUrl": "https://github.com/morluto/rea.git",
-      "updatedAt": "2026-12-04T00:31:51.679Z"
+      "updatedAt": "2026-12-05T00:14:20.771Z"
     },
     "shadcn": {
       "commit": "4057453399be6b9737a1645da46a78acc415c93a",
@@ -195,14 +195,14 @@
       "updatedAt": "2026-09-05T20:30:20.924Z"
     },
     "ui-ux-pro-max": {
-      "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
+      "commit": "6bebbb93e759b849b259e86804f1b281aacd3ddc",
       "installedAt": "2026-03-29T23:10:04.361Z",
-      "skillFolderHash": "7b6f449077ce7ef2ddd71f872ec899756ca33351",
+      "skillFolderHash": "daac408304128d0e2077e833d0df6c6704dc8470",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-03T22:32:53.018Z"
+      "updatedAt": "2026-12-05T00:14:21.579Z"
     },
     "vercel-composition-patterns": {
       "installedAt": "2026-04-01T21:53:32.811Z",
