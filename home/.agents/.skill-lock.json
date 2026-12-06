@@ -155,6 +155,28 @@
       "sourceUrl": "https://github.com/anthropics/skills.git",
       "updatedAt": "2026-11-19T01:00:08.594Z"
     },
+    "mcp-builder": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-12-06T17:16:27.422Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "ea6e4d7bc108b44b3009129688049e23d801f0f3",
+      "skillPath": "skills/mcp-builder/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-06T17:16:27.422Z"
+    },
+    "pdf": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-12-06T17:16:27.425Z",
+      "pluginName": "document-skills",
+      "skillFolderHash": "ff7f37394819e5fa311324f953e3c0053a12309d",
+      "skillPath": "skills/pdf/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-06T17:16:27.425Z"
+    },
     "reverse-engineer-anything": {
       "commit": "67bc13b79f9e3899bb3adcb9aa27a8d6bb835aeb",
       "installedAt": "2026-10-10T20:06:59.420Z",
@@ -174,6 +196,17 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/shadcn/ui.git",
       "updatedAt": "2026-12-03T22:32:44.833Z"
+    },
+    "skill-creator": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-12-06T17:16:27.427Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "3cf9a8db32597ba3e24b584a3d696f4e11c7d7b6",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-06T17:16:27.427Z"
     },
     "sonar-list-issues": {
       "installedAt": "2026-09-05T20:21:26.275Z",
