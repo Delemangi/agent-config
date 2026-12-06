@@ -156,14 +156,14 @@
       "updatedAt": "2026-11-19T01:00:08.594Z"
     },
     "reverse-engineer-anything": {
-      "commit": "20099225331f41100899737f4d3d0c86cc6621ec",
+      "commit": "e5004c11eaed3c44d003f8994dee4696f0dd149c",
       "installedAt": "2026-10-10T20:06:59.420Z",
-      "skillFolderHash": "e654ddf0479bc390d8f6830c541219eca3e6d835",
+      "skillFolderHash": "31e50b8577c26aabf6ec7325b2e5b18280ad72bf",
       "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
       "source": "morluto/rea",
       "sourceType": "github",
       "sourceUrl": "https://github.com/morluto/rea.git",
-      "updatedAt": "2026-12-05T00:14:20.771Z"
+      "updatedAt": "2026-12-06T00:43:27.545Z"
     },
     "shadcn": {
       "commit": "4057453399be6b9737a1645da46a78acc415c93a",
@@ -195,14 +195,14 @@
       "updatedAt": "2026-09-05T20:30:20.924Z"
     },
     "ui-ux-pro-max": {
-      "commit": "6bebbb93e759b849b259e86804f1b281aacd3ddc",
+      "commit": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
       "installedAt": "2026-03-29T23:10:04.361Z",
-      "skillFolderHash": "daac408304128d0e2077e833d0df6c6704dc8470",
+      "skillFolderHash": "6f099faae47b606d51e8b0b66a50398e4bfedc5e",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-05T00:14:21.579Z"
+      "updatedAt": "2026-12-06T00:43:29.013Z"
     },
     "vercel-composition-patterns": {
       "installedAt": "2026-04-01T21:53:32.811Z",
