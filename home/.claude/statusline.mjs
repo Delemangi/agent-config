@@ -104,7 +104,11 @@ const cw = d.context_window;
 if (cw && cw.used_percentage != null) {
   const cu = cw.current_usage;
   const used = (cu ? (cu.input_tokens || 0) + (cu.cache_creation_input_tokens || 0) + (cu.cache_read_input_tokens || 0) : cw.total_input_tokens) || 0;
-  const size = cw.context_window_size || 200000;
+  // Since Claude Code 2.1.336 used_percentage is measured against the auto-compact
+  // window, which is smaller than the model maximum reported by context_window_size.
+  // Derive the window actually in use so the token pair agrees with the gauge.
+  const autoWindow = cw.used_percentage > 0 && used > 0 ? Math.round((used * 100) / cw.used_percentage) : 0;
+  const size = autoWindow || cw.context_window_size || 200000;
   l1.push(`${gauge('ctx', cw.used_percentage)} ${C.dim}${fmtTok(used)}/${fmtTok(size)}${C.reset}`);
 }
 
