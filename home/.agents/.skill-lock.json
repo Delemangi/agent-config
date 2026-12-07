@@ -67,14 +67,14 @@
       "updatedAt": "2026-04-08T08:08:08.404Z"
     },
     "council-review": {
-      "commit": "1534aab556860b667a6df1314e4a4d8c1a6e73e4",
+      "commit": "471cec52f906b74bb34ba31ff7281a34419558a4",
       "installedAt": "2026-11-27T00:50:05.940Z",
-      "skillFolderHash": "7b3969e3a6b4eb9791948ca06e5bbef6aab762c5",
+      "skillFolderHash": "5fa8edf0fbbed13c1411175e04a874b27bfcd8bb",
       "skillPath": "skills/council-review/SKILL.md",
       "source": "osint-forge/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/osint-forge/skills.git",
-      "updatedAt": "2026-11-27T00:50:05.940Z"
+      "updatedAt": "2026-12-07T01:49:37.929Z"
     },
     "create-github-action-workflow-specification": {
       "installedAt": "2026-08-23T14:59:09.365Z",
