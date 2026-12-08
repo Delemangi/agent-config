@@ -86,14 +86,14 @@
       "updatedAt": "2026-08-23T14:59:09.365Z"
     },
     "design-system": {
-      "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
+      "commit": "c07c6f51911d87841fefb4589e0ebeeb39e3b6d7",
       "installedAt": "2026-07-09T22:32:34.379Z",
-      "skillFolderHash": "58b4d3bed4604608ade5636f99a84c4b83337de8",
+      "skillFolderHash": "578336c7e6bd0ab9783bea1625affed3a3bec1b9",
       "skillPath": ".claude/skills/design-system/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-03T22:30:44.480Z"
+      "updatedAt": "2026-12-07T10:40:25.330Z"
     },
     "discord-bot": {
       "installedAt": "2026-08-23T14:59:13.323Z",
@@ -105,14 +105,14 @@
       "updatedAt": "2026-08-23T14:59:13.323Z"
     },
     "docker-build-strategies": {
-      "commit": "ce4693b88722334625780ca8e9d54201b2d96f6d",
+      "commit": "7235e274522cfdb67a8bfc5df88f1b0e5aa511ed",
       "installedAt": "2026-11-21T20:33:49.476Z",
-      "skillFolderHash": "0f4f95fd7acfc9de748be5440a65bb5869233e71",
+      "skillFolderHash": "ea03a1f11163a5697c301fb1a01ccf4309251f84",
       "skillPath": "skills/docker-build-strategies/SKILL.md",
       "source": "docker/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
-      "updatedAt": "2026-12-03T22:31:31.241Z"
+      "updatedAt": "2026-12-08T10:48:36.920Z"
     },
     "docx": {
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
@@ -188,14 +188,14 @@
       "updatedAt": "2026-12-06T16:56:41.056Z"
     },
     "shadcn": {
-      "commit": "4057453399be6b9737a1645da46a78acc415c93a",
+      "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
       "installedAt": "2026-03-29T23:13:51.920Z",
-      "skillFolderHash": "b46b6122225d82623f4f5d7865d955a07a6d514c",
+      "skillFolderHash": "b43c780b77afe0c72eb7579295d52f388be29b88",
       "skillPath": "skills/shadcn/SKILL.md",
       "source": "shadcn/ui",
       "sourceType": "github",
       "sourceUrl": "https://github.com/shadcn/ui.git",
-      "updatedAt": "2026-12-03T22:32:44.833Z"
+      "updatedAt": "2026-12-08T10:48:37.484Z"
     },
     "skill-creator": {
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
@@ -228,14 +228,14 @@
       "updatedAt": "2026-09-05T20:30:20.924Z"
     },
     "ui-ux-pro-max": {
-      "commit": "10c940056cce709c05df020b40e7113d62b3a30e",
+      "commit": "e052565b23a83402a4653a86af27c4f9632dd8b1",
       "installedAt": "2026-03-29T23:10:04.361Z",
-      "skillFolderHash": "cc8f56632df235b8e48109efa83fdc0ac6e3be6d",
+      "skillFolderHash": "1dbb3161e1a2f3b3ae3ce02940478da55be416dd",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-06T16:56:42.139Z"
+      "updatedAt": "2026-12-08T10:48:38.308Z"
     },
     "vercel-composition-patterns": {
       "installedAt": "2026-04-01T21:53:32.811Z",
