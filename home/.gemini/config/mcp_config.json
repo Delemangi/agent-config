@@ -1,5 +1,13 @@
 {
   "mcpServers": {
+    "chrome_devtools": {
+      "args": ["-y", "chrome-devtools-mcp@latest", "--auto-connect", "--no-usage-statistics", "--no-performance-crux"],
+      "command": "npx",
+      "disabled": false,
+      "env": {
+        "CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS": "1"
+      }
+    },
     "codegraph": {
       "args": ["serve", "--mcp"],
       "command": "codegraph",
