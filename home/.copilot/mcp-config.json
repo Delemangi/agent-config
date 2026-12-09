@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "chrome_devtools": {
+      "type": "local",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--auto-connect",
+        "--no-usage-statistics",
+        "--no-performance-crux"
+      ],
+      "env": {
+        "CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS": "1"
+      },
+      "tools": ["*"]
+    },
+    "codegraph": {
+      "type": "local",
+      "command": "codegraph",
+      "args": ["serve", "--mcp"],
+      "env": {
+        "CODEGRAPH_TELEMETRY": "0"
+      },
+      "tools": ["*"]
+    },
+    "grep_app": {
+      "type": "http",
+      "url": "https://mcp.grep.app",
+      "tools": ["*"]
+    }
+  }
+}
