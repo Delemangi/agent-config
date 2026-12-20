@@ -1,22 +1,41 @@
 approval_policy = "never"
-
 default_permissions = ":danger-full-access"
-
 model = "gpt-6.2-sol"
 model_reasoning_effort = "high"
 model_reasoning_summary = "auto"
-
+model_verbosity = "low"
+plan_mode_reasoning_effort = "high"
 # Keep repository instructions shared with Claude and other tools.
 project_doc_fallback_filenames = ["CLAUDE.md"]
-
 review_model = "gpt-6.2-astra"
+service_tier = "default"
 
 [agents]
 default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "medium"
+max_concurrent_threads_per_session = 8
 
 [features]
 hooks = true
 memories = true
 multi_agent_v2 = true
+
+[mcp_servers.chrome_devtools]
+args = ["-y", "chrome-devtools-mcp@latest", "--auto-connect", "--no-usage-statistics", "--no-performance-crux"]
+command = "npx"
+
+[mcp_servers.chrome_devtools.env]
+CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS = "1"
+
+[mcp_servers.codegraph]
+args = ["serve", "--mcp"]
+command = "codegraph"
+
+[mcp_servers.codegraph.env]
+CODEGRAPH_TELEMETRY = "0"
+
+[mcp_servers.grep_app]
+default_tools_approval_mode = "approve"
+url = "https://mcp.grep.app"
 
 # Codex generates [hooks.state] trust records locally. Do not publish them.
