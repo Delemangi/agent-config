@@ -36,7 +36,12 @@
               "id": "agents",
               "type": "block",
               "content": {
-                "mod": "agents"
+                "mod": "flock",
+                "props": {
+                  "replaces": {
+                    "mod": "agents"
+                  }
+                }
               },
               "size": {
                 "weight": 1

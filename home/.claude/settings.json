@@ -7,7 +7,6 @@
   },
   "cleanupPeriodDays": 90,
   "defaultShell": "powershell",
-  "effortLevel": "medium",
   "enabledPlugins": {
     "cc-plugin-you-should-know@builtin": true,
     "code-review@claude-plugins-official": true,
@@ -16,6 +15,7 @@
   },
   "env": {
     "CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG": "1",
+    "CLAUDE_CODE_EFFORT_LEVEL": "medium",
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
     "CLAUDE_CODE_PLUGIN_DIRS": "~/.claude/mods/agent-row-status",
     "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet",
@@ -55,14 +55,14 @@
     "wrangler": "name-only",
     "xlsx": "user-invocable-only"
   },
-  "skipAutoPermissionPrompt": true,
   "skipDangerousModePermissionPrompt": true,
-  "skipWorkflowUsageWarning": true,
   "statusLine": {
     "command": "node \"$HOME/.claude/statusline.mjs\"",
     "refreshInterval": 60,
     "type": "command"
   },
+  "switchModelsOnFlag": false,
+  "syncClaudeAiPlugins": false,
   "syncClaudeAiSkills": false,
   "teammateMode": "auto",
   "tui": "fullscreen",
