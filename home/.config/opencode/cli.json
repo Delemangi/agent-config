@@ -23,7 +23,7 @@
   },
   "tabs": {
     "indicators": "numbers",
-    "mode": "on"
+    "mode": "auto"
   },
   "theme": {
     "mode": "system",

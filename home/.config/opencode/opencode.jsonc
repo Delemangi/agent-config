@@ -127,6 +127,10 @@
       "description": "Curated agentic AI architecture, context engineering, memory, evaluation, security, and production guidance. Consult relevant documents under docs/ for design options and checklists. Treat as secondary reference material; verify technical claims and version-specific APIs against primary sources.",
       "repository": "ankurkumarz/agentic-ai-knowledge-base"
     },
+    "keys": {
+      "description": "Sensitive service credentials, API keys, and account access notes, organized by service. Consult only the relevant file when credentials are needed for a user-authorized task. Never print secrets, include them in prompts or logs, or commit them to a repository.",
+      "path": "D:/Keys"
+    },
     "owasp-asvs": {
       "description": "OWASP Application Security Verification Standard. Consult relevant requirements when designing or reviewing web application security, including authentication, authorization, session management, and sensitive-data handling. Cite requirement IDs with their ASVS version; distinguish released requirements from unreleased changes and apply only those relevant to the project's scope.",
       "repository": "OWASP/ASVS"
@@ -134,5 +138,8 @@
   },
   "websearch": {
     "provider": "exa"
+  },
+  "worktree": {
+    "directory": "E:/worktrees"
   }
 }
