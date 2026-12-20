@@ -1,6 +1,6 @@
 # agent-config
 
-My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude Code, Codex, GitHub Copilot CLI, Antigravity, and Herdr.
+My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude Code, Codex, GitHub Copilot CLI, Antigravity, Cursor CLI, and Herdr.
 
 `home/` mirrors the home directory, so `home/.claude/settings.json` belongs at `~/.claude/settings.json`. There is no install script — copy whichever files you want and adapt them. Some entries are specific to this machine, such as the Windows paths for the REA MCP server's toolchain, so expect to edit before reusing.
 
@@ -11,6 +11,7 @@ My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude 
 - **Codex** - `home/.codex/`: `config.toml` and `AGENTS.md`.
 - **GitHub Copilot CLI** - `home/.copilot/`: personal `copilot-instructions.md`, `mcp-config.json` for shared MCP servers, and `settings.json`. Skills come from `home/.agents/skills` like the other agents.
 - **Antigravity** - `home/.gemini/`: `GEMINI.md`, CLI settings, and MCP config.
+- **Cursor CLI** - `home/.cursor/`: portable `cli-config.json` settings and `mcp.json` for shared MCP servers. Account and runtime state are intentionally not tracked.
 - **Herdr** - `home/.config/herdr-app/`: settings, keybindings, and the main-panels layout. The [Sandglass](https://github.com/Delemangi/sandglass) usage mod is installed separately, not vendored.
 - **Skills** — `home/.agents/.skill-lock.json` records which skills are installed and where they came from. The skill files themselves are ignored by Git, so this lockfile is what makes the set reproducible.
 
