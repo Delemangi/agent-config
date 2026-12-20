@@ -86,14 +86,14 @@
       "updatedAt": "2026-08-23T14:59:09.365Z"
     },
     "design-system": {
-      "commit": "80fd422b1306cf0f0680810561858a2c22d9f877",
+      "commit": "379cf5c88b5e7978040eb244b8e1ad684e4e63f6",
       "installedAt": "2026-07-09T22:32:34.379Z",
-      "skillFolderHash": "065c833c56ebb7d37d7bc9df011ecbc358f94960",
+      "skillFolderHash": "6000a0aebed9a0cc59a031b825a7c02269a8d045",
       "skillPath": ".claude/skills/design-system/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-19T22:17:34.365Z"
+      "updatedAt": "2026-12-20T23:30:10.190Z"
     },
     "discord-bot": {
       "installedAt": "2026-08-23T14:59:13.323Z",
