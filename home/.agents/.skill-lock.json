@@ -28,34 +28,34 @@
       "updatedAt": "2026-07-09T22:32:51.098Z"
     },
     "ai-sdk": {
-      "commit": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "commit": "94bffe07b2a3de442ad262d1e245940f1172fe86",
       "installedAt": "2026-06-26T21:25:52.338Z",
-      "skillFolderHash": "8ae2ea95c5d983d0843bf973a9db352398b7802a",
+      "skillFolderHash": "a3eafacebf1f5288d0082a179384d0d2213d0022",
       "skillPath": "skills/ai-sdk/SKILL.md",
       "source": "vercel/ai",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel/ai.git",
-      "updatedAt": "2026-12-05T00:14:19.902Z"
+      "updatedAt": "2026-12-19T16:39:41.460Z"
     },
     "brand": {
-      "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
+      "commit": "8e8e3f93225267bf1e3fc11809c111a8e289f943",
       "installedAt": "2026-07-09T22:32:34.376Z",
-      "skillFolderHash": "1c9a1336dadd198f61a1528a03ec8bdffef933b6",
+      "skillFolderHash": "7bda19783abd73f124a433d01f1c7db7ecf3a5e6",
       "skillPath": ".claude/skills/brand/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-03T22:30:44.150Z"
+      "updatedAt": "2026-12-19T16:39:41.474Z"
     },
     "cloudflare": {
-      "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
       "installedAt": "2026-05-13T20:44:06.932Z",
-      "skillFolderHash": "d2eb3d50d7472b8c295a125602d1e41d51dd831f",
+      "skillFolderHash": "da230a3aaaa8e60d0c263495fe5a7179bb806377",
       "skillPath": "skills/cloudflare/SKILL.md",
       "source": "cloudflare/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/skills.git",
-      "updatedAt": "2026-12-08T14:45:16.723Z"
+      "updatedAt": "2026-12-17T20:44:01.478Z"
     },
     "conventional-commit": {
       "installedAt": "2026-04-08T08:08:08.404Z",
@@ -67,14 +67,14 @@
       "updatedAt": "2026-04-08T08:08:08.404Z"
     },
     "council-review": {
-      "commit": "471cec52f906b74bb34ba31ff7281a34419558a4",
+      "commit": "e9ad6f58e5df45b74ad816780295a136bb67122a",
       "installedAt": "2026-11-27T00:50:05.940Z",
-      "skillFolderHash": "5fa8edf0fbbed13c1411175e04a874b27bfcd8bb",
+      "skillFolderHash": "ec263f712cc4b0dfd401da61077790e2efe1c412",
       "skillPath": "skills/council-review/SKILL.md",
       "source": "osint-forge/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/osint-forge/skills.git",
-      "updatedAt": "2026-12-07T01:49:37.929Z"
+      "updatedAt": "2026-12-16T15:46:37.697Z"
     },
     "create-github-action-workflow-specification": {
       "installedAt": "2026-08-23T14:59:09.365Z",
@@ -86,14 +86,14 @@
       "updatedAt": "2026-08-23T14:59:09.365Z"
     },
     "design-system": {
-      "commit": "c07c6f51911d87841fefb4589e0ebeeb39e3b6d7",
+      "commit": "80fd422b1306cf0f0680810561858a2c22d9f877",
       "installedAt": "2026-07-09T22:32:34.379Z",
-      "skillFolderHash": "578336c7e6bd0ab9783bea1625affed3a3bec1b9",
+      "skillFolderHash": "065c833c56ebb7d37d7bc9df011ecbc358f94960",
       "skillPath": ".claude/skills/design-system/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-07T10:40:25.330Z"
+      "updatedAt": "2026-12-19T22:17:34.365Z"
     },
     "discord-bot": {
       "installedAt": "2026-08-23T14:59:13.323Z",
@@ -125,23 +125,24 @@
       "updatedAt": "2026-12-03T22:29:45.905Z"
     },
     "fastapi": {
-      "commit": "8e36534d99c08c75ee1cbaa76c2e902235bfe402",
+      "commit": "cb3ccf4a4070ad807617340d098487e07f96414f",
       "installedAt": "2026-05-13T20:43:57.248Z",
-      "skillFolderHash": "8e800691db6f946f4431900728affe18fe26acb2",
+      "skillFolderHash": "b43d72b6d88a4e0fae3437c53aebf6b7adc184fb",
       "skillPath": "fastapi/.agents/skills/fastapi/SKILL.md",
       "source": "fastapi/fastapi",
       "sourceType": "github",
       "sourceUrl": "https://github.com/fastapi/fastapi.git",
-      "updatedAt": "2026-12-03T22:32:01.839Z"
+      "updatedAt": "2026-12-17T15:16:34.905Z"
     },
     "find-skills": {
+      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
       "installedAt": "2026-03-29T22:59:53.494Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-07-25T19:40:22.304Z"
+      "updatedAt": "2026-12-15T20:22:14.580Z"
     },
     "frontend-design": {
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
@@ -178,14 +179,14 @@
       "updatedAt": "2026-12-06T17:16:27.425Z"
     },
     "reverse-engineer-anything": {
-      "commit": "67bc13b79f9e3899bb3adcb9aa27a8d6bb835aeb",
+      "commit": "be0e99ffe0f533adfb6b3c05a441c6d7fd168dab",
       "installedAt": "2026-10-10T20:06:59.420Z",
-      "skillFolderHash": "2f30d133cf6398447a4806055e9145caf83998a9",
+      "skillFolderHash": "999f52a9ac61039c26c47419320196630a4a3f38",
       "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
       "source": "morluto/rea",
       "sourceType": "github",
       "sourceUrl": "https://github.com/morluto/rea.git",
-      "updatedAt": "2026-12-06T16:56:41.056Z"
+      "updatedAt": "2026-12-20T15:45:57.246Z"
     },
     "shadcn": {
       "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
@@ -228,32 +229,34 @@
       "updatedAt": "2026-09-05T20:30:20.924Z"
     },
     "ui-ux-pro-max": {
-      "commit": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
+      "commit": "b8120d26abb98dd435d8fdc47f780e44475b357b",
       "installedAt": "2026-03-29T23:10:04.361Z",
-      "skillFolderHash": "b5427b76b1ed81a5cabb8aeba8074bee4e03d9af",
+      "skillFolderHash": "8cc979337141aad0e6965d49ff85132443831695",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
-      "updatedAt": "2026-12-08T14:45:17.622Z"
+      "updatedAt": "2026-12-17T15:16:34.880Z"
     },
     "vercel-composition-patterns": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "installedAt": "2026-04-01T21:53:32.811Z",
-      "skillFolderHash": "bf90d0a4b83ea054653350f9c67f6de235d3a368",
+      "skillFolderHash": "e55d99229b270a9a9ae203937ae20fc0868db07f",
       "skillPath": "skills/composition-patterns/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "updatedAt": "2026-04-01T21:53:32.811Z"
+      "updatedAt": "2026-12-11T18:59:19.470Z"
     },
     "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "installedAt": "2026-03-29T23:06:14.934Z",
-      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "skillFolderHash": "a77b7afc12ff3069c9742c7e821e03657c1ebd39",
       "skillPath": "skills/react-best-practices/SKILL.md",
       "source": "vercel-labs/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "updatedAt": "2026-04-26T16:41:10.683Z"
+      "updatedAt": "2026-12-11T18:59:20.268Z"
     },
     "web-design-guidelines": {
       "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
@@ -266,13 +269,14 @@
       "updatedAt": "2026-12-03T22:29:45.423Z"
     },
     "wrangler": {
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
       "installedAt": "2026-05-13T20:44:51.926Z",
-      "skillFolderHash": "a008bb54eab6653272b18ee0f74ba656bb19ac8d",
+      "skillFolderHash": "a54a927ec27636754195222ccb60e762eb5c768a",
       "skillPath": "skills/wrangler/SKILL.md",
       "source": "cloudflare/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/skills.git",
-      "updatedAt": "2026-10-30T19:08:28.128Z"
+      "updatedAt": "2026-12-14T18:51:40.182Z"
     },
     "xlsx": {
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
