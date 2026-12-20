@@ -21,7 +21,7 @@ memories = true
 multi_agent_v2 = true
 
 [mcp_servers.chrome_devtools]
-args = ["-y", "chrome-devtools-mcp@latest", "--auto-connect", "--no-usage-statistics", "--no-performance-crux"]
+args = ["-y", "chrome-devtools-mcp@latest", "--auto-connect", "--background-new-pages", "--no-usage-statistics", "--no-performance-crux", "--no-devtools-comments", "--screenshot-max-width=1280", "--screenshot-max-height=800"]
 command = "npx"
 
 [mcp_servers.chrome_devtools.env]
@@ -33,6 +33,8 @@ args = ["serve", "--mcp"]
 command = "codegraph"
 
 [mcp_servers.codegraph.env]
+CODEGRAPH_MCP_TOOLS = "explore,node,search,callers,callees,impact,files,status"
+CODEGRAPH_NO_UPDATE_CHECK = "1"
 CODEGRAPH_TELEMETRY = "0"
 
 [mcp_servers.grep_app]

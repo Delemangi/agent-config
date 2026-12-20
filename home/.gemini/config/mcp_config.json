@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "chrome_devtools": {
-      "args": ["-y", "chrome-devtools-mcp@latest", "--auto-connect", "--no-usage-statistics", "--no-performance-crux"],
+      "args": ["-y", "chrome-devtools-mcp@latest", "--auto-connect", "--background-new-pages", "--no-usage-statistics", "--no-performance-crux", "--no-devtools-comments", "--screenshot-max-width=1280", "--screenshot-max-height=800"],
       "command": "npx",
       "disabled": false,
       "env": {
@@ -13,6 +13,8 @@
       "command": "codegraph",
       "disabled": false,
       "env": {
+        "CODEGRAPH_MCP_TOOLS": "explore,node,search,callers,callees,impact,files,status",
+        "CODEGRAPH_NO_UPDATE_CHECK": "1",
         "CODEGRAPH_TELEMETRY": "0"
       }
     },
