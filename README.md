@@ -12,7 +12,7 @@ My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude 
 - **GitHub Copilot CLI** - `home/.copilot/`: personal `copilot-instructions.md`, `mcp-config.json` for shared MCP servers, and `settings.json`. Skills come from `home/.agents/skills` like the other agents.
 - **Antigravity** - `home/.gemini/`: `GEMINI.md`, CLI settings, and MCP config.
 - **Cursor CLI** - `home/.cursor/`: portable `cli-config.json` settings and `mcp.json` for shared MCP servers. Account and runtime state are intentionally not tracked.
-- **Herdr** - `home/.config/herdr-app/`: settings, keybindings, and the main-panels layout. The [Sandglass](https://github.com/Delemangi/sandglass) usage mod is installed separately, not vendored.
+- **Herdr** - `home/.config/herdr-app/`: settings, keybindings, and the main-panels layout. The [Sandglass](https://github.com/Delemangi/sandglass), Cowbell, and [Flock](https://github.com/Delemangi/flock) mods are installed separately, not vendored; see `mods/README.md`.
 - **Skills** — `home/.agents/.skill-lock.json` records which skills are installed and where they came from. The skill files themselves are ignored by Git, so this lockfile is what makes the set reproducible.
 
 ## License
