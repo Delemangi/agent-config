@@ -65,10 +65,9 @@
         "command": ["uvx", "--python", "3.12", "plane-mcp-server", "stdio"],
         "disabled": true,
         "environment": {
-          // Set these for your Plane instance, or remove this MCP.
           "PLANE_API_KEY": "{file:~/.config/opencode/secrets/plane-token}",
-          "PLANE_BASE_URL": "",
-          "PLANE_WORKSPACE_SLUG": ""
+          "PLANE_BASE_URL": "https://tasks.delemangi.com",
+          "PLANE_WORKSPACE_SLUG": "delemangi"
         },
         "type": "local"
       },
