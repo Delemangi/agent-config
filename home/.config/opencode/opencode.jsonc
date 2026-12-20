@@ -79,6 +79,7 @@
       "rea": {
         "command": ["rea", "mcp"],
         "disabled": true,
+        // Windows toolchain paths; update for other hosts.
         "environment": {
           "GHIDRA_INSTALL_DIR": "C:\\Users\\Stefan\\tools\\ghidra_12.2_PUBLIC",
           "JAVA_HOME": "C:\\Program Files\\Amazon Corretto\\jdk25.0.5_1"
@@ -128,6 +129,7 @@
     },
     "keys": {
       "description": "Sensitive service credentials, API keys, and account access notes, organized by service. Consult only the relevant file when credentials are needed for a user-authorized task. Never print secrets, include them in prompts or logs, or commit them to a repository.",
+      // Windows path; update for other hosts.
       "path": "D:/Keys"
     },
     "owasp-asvs": {
@@ -139,6 +141,7 @@
     "provider": "exa"
   },
   "worktree": {
+    // Windows path; update for other hosts.
     "directory": "E:/worktrees"
   }
 }

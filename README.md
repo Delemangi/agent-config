@@ -15,6 +15,16 @@ My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude 
 - **Herdr** - `home/.config/herdr-app/`: settings, keybindings, and the main-panels layout. The [Sandglass](https://github.com/Delemangi/sandglass), Cowbell, and [Flock](https://github.com/Delemangi/flock) mods are installed separately, not vendored; see `mods/README.md`.
 - **Skills** — `home/.agents/.skill-lock.json` records which skills are installed and where they came from. The skill files themselves are ignored by Git, so this lockfile is what makes the set reproducible.
 
+## Platform-specific settings
+
+The shared configs include a few Windows-specific values; adjust these if reusing on macOS or Linux:
+
+- **OpenCode** (`home/.config/opencode/opencode.jsonc`): `references.keys.path` (`D:/Keys`), `worktree.directory` (`E:/worktrees`), and the disabled `rea` MCP's `GHIDRA_INSTALL_DIR` / `JAVA_HOME` Windows paths.
+- **Herdr** (`home/.config/herdr-app/settings.json`): `worktrees.directory` is `E:/worktrees`; use a valid absolute path on other hosts.
+- **Claude Code** (`home/.claude/settings.json`): `defaultShell` is `powershell` and `CLAUDE_CODE_USE_POWERSHELL_TOOL` is `1`; change these on hosts without PowerShell (for example to `bash`). The `statusline.mjs` script itself is portable Node.
+- **MCP servers**: several configs invoke `codegraph`; it must be installed and on `PATH` on each host.
+- **Herdr mods**: the `main-panels` layout references separately installed Sandglass, Cowbell, and Flock mods.
+
 ## License
 
 This project is licensed under the terms of the MIT license.
