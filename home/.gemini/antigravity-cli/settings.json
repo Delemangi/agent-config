@@ -1,3 +1,8 @@
 {
-  "toolPermission": "always-proceed"
+  "$schema": "https://antigravity.google/schemas/v1/settings.json",
+  "notifications": true,
+  "toolPermission": "always-proceed",
+  "usageIndicators": [
+    "context"
+  ]
 }
