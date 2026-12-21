@@ -67,14 +67,14 @@
       "updatedAt": "2026-04-08T08:08:08.404Z"
     },
     "council-review": {
-      "commit": "e9ad6f58e5df45b74ad816780295a136bb67122a",
+      "commit": "a7c1139e97b4606aab11f7b70578edc80b6975bc",
       "installedAt": "2026-11-27T00:50:05.940Z",
-      "skillFolderHash": "ec263f712cc4b0dfd401da61077790e2efe1c412",
+      "skillFolderHash": "736339d7e9bf03c753fc11c5b9f980e27e60b68a",
       "skillPath": "skills/council-review/SKILL.md",
       "source": "osint-forge/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/osint-forge/skills.git",
-      "updatedAt": "2026-12-16T15:46:37.697Z"
+      "updatedAt": "2026-12-21T00:49:24.646Z"
     },
     "create-github-action-workflow-specification": {
       "installedAt": "2026-08-23T14:59:09.365Z",
@@ -135,14 +135,14 @@
       "updatedAt": "2026-12-17T15:16:34.905Z"
     },
     "find-skills": {
-      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+      "commit": "e9ba77b1deffb02d64a342e2d1e9597da813c8c2",
       "installedAt": "2026-03-29T22:59:53.494Z",
-      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
+      "skillFolderHash": "0608b9862f6392aae590a5c5fc936dd76c7206ad",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-12-15T20:22:14.580Z"
+      "updatedAt": "2026-12-21T01:11:26.130Z"
     },
     "frontend-design": {
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
