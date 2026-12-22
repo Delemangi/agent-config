@@ -6,7 +6,7 @@ My configuration for the agent CLIs and apps I use day to day: OpenCode, Claude 
 
 ## What's in here
 
-- **OpenCode** — `home/.config/opencode/`: `opencode.jsonc` for providers, MCP servers and permissions; `cli.json` for the TUI; `oh-my-opencode-slim.json` for per-preset agent models, skills and MCP access, with prompt appendices in `oh-my-opencode-slim/`; and global instructions in `AGENTS.md`.
+- **OpenCode** — `home/.config/opencode/`: `opencode.jsonc` for providers, global permissions, agent overrides and MCP servers; `cli.json` for the TUI; `oh-my-opencode-slim.json` for per-preset agent models, Council seats, and prompt appendices in `oh-my-opencode-slim/`; and global instructions in `AGENTS.md`. `gh_grep` and `context7` are declared explicitly so they remain available without OMO Slim; using the same names lets OMO Slim reuse them instead of injecting duplicate built-ins.
 - **Claude Code** — `home/.claude/`: `settings.json`, `CLAUDE.md`, a custom `statusline.mjs`, and `mods/agent-row-status/`, a small plugin that renders subagent rows with model, context, tokens and elapsed time.
 - **Codex** - `home/.codex/`: `config.toml` and `AGENTS.md`.
 - **GitHub Copilot CLI** - `home/.copilot/`: personal `copilot-instructions.md`, `mcp-config.json` for shared MCP servers, and `settings.json`. Skills come from `home/.agents/skills` like the other agents.

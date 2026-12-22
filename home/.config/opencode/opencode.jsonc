@@ -49,6 +49,12 @@
         },
         "type": "local"
       },
+      "context7": {
+        "disabled": false,
+        "oauth": false,
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp"
+      },
       "finki_hub_data": {
         "disabled": true,
         "headers": {
@@ -57,7 +63,7 @@
         "type": "remote",
         "url": "https://data.finki-hub.com/mcp"
       },
-      "grep_app": {
+      "gh_grep": {
         "disabled": false,
         "type": "remote",
         "url": "https://mcp.grep.app"
@@ -109,6 +115,7 @@
     }
   },
   "permissions": [
+    // Allow everything except direct .env reads.
     {
       "action": "*",
       "effect": "allow",
